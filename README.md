@@ -25,10 +25,3 @@ A Formula 1 dashboard with standings, race breakdowns, driver comparisons, title
 
 **Languages:** JavaScript, Java, C#, Python, GDScript<br>
 **Frameworks and engines:** Django, ASP.NET Core, libGDX, Godot
-
-## Stats
-
-<p align="center">
-  <img height="180" alt="Piotr's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=chamage" />
-  <img height="180" alt="Piotr's most used languages" src="https://github-readme-stats.vercel.app/api/top-langs?username=chamage&layout=compact&langs_count=8&card_width=320" />
-</p>
